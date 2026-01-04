@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*_cache/
+*.so
+venv/
+deepfake/
+.env
+
+# Project specific
+output/
+clips/
+processed/
+*.mp3
+*.m4a
+
+# Model paths (usually too large)
+*.pth
+*.tfevents.*
+
+# Exclude generic wavs
+*.wav
+
+# Explicitly Include specific wavs
+!output_socialism.wav
+!clip_0000.wav
+
+# Other
+.DS_Store
+.ipynb_checkpoints/
